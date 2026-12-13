@@ -19,9 +19,9 @@ function About() {
         />
         <div className="min-w-0">
           <h1 className="text-[24px] md:text-[28px] font-extralight leading-tight m-0">
-            Software <span className="text-secondary-text-color">Developer</span>
+            Staff <span className="text-secondary-text-color">Engineer</span>
           </h1>
-          <div className="text-[17px] font-extralight text-secondary-text-color mt-1">Lifelong learner</div>
+          <div className="text-[17px] font-extralight text-secondary-text-color mt-1">Based in Vienna, working in the healthcare industry</div>
           <div className="mt-6 text-base font-extralight leading-[1.85] text-primary-text-color flex flex-col gap-4">
             <p className="m-0">
               I've designed my blog to be like a business card: a quick introduction to me and my work. It contains findings and information I encounter during my hobby projects or work.
